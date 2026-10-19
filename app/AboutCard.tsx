@@ -7,8 +7,8 @@ import Image from "next/image";
 import { useState } from "react";
 
 const images = [
-  { src: channa1, alt: "Dr. Channa - Lead Clinician" },
-  { src: channa2, alt: "Dr. Channa - Clinic & Treatments" },
+  { src: channa1, alt: "Channa - Founder & Advanced Aesthetics Practitioner" },
+  { src: channa2, alt: "Channa - Clinic & Treatments" },
 ];
 
 interface AboutCardProps {
@@ -33,10 +33,10 @@ export default function AboutCard({
   return (
     <div
       id={id}
-      className={`bg-white rounded-3xl overflow-hidden shadow-[0_20px_50px_-15px_rgba(0,0,0,0.08)] border border-[#EBE5DF] ${className}`}
+      className={`bg-surface-elevated rounded-card overflow-hidden shadow-subtle border border-border-subtle ${className}`}
     >
       {/* Full Portrait Container Carousel */}
-      <div className="relative w-full h-125 sm:h-155 bg-[#1C1917] group">
+      <div className="relative w-full h-125 sm:h-155 bg-surface-dark group">
         {images.map((image, index) => (
           <div
             key={index}
@@ -64,14 +64,14 @@ export default function AboutCard({
         <button
           onClick={prevSlide}
           aria-label="Previous Image"
-          className="absolute left-4 top-1/2 -translate-y-1/2 z-30 w-10 h-10 rounded-full bg-black/40 hover:bg-black/70 text-white backdrop-blur-md flex items-center justify-center border border-white/10 transition sm:opacity-0 group-hover:opacity-100"
+          className="absolute left-4 top-1/2 -translate-y-1/2 z-30 w-10 h-10 rounded-full bg-black/40 hover:bg-black/70 text-white backdrop-blur-md flex items-center justify-center border border-white/10 transition sm:opacity-0 group-hover:opacity-100 cursor-pointer"
         >
           <ChevronLeft className="w-5 h-5" />
         </button>
         <button
           onClick={nextSlide}
           aria-label="Next Image"
-          className="absolute right-4 top-1/2 -translate-y-1/2 z-30 w-10 h-10 rounded-full bg-black/40 hover:bg-black/70 text-white backdrop-blur-md flex items-center justify-center border border-white/10 transition sm:opacity-0 group-hover:opacity-100"
+          className="absolute right-4 top-1/2 -translate-y-1/2 z-30 w-10 h-10 rounded-full bg-black/40 hover:bg-black/70 text-white backdrop-blur-md flex items-center justify-center border border-white/10 transition sm:opacity-0 group-hover:opacity-100 cursor-pointer"
         >
           <ChevronRight className="w-5 h-5" />
         </button>
@@ -83,9 +83,9 @@ export default function AboutCard({
               key={index}
               onClick={() => setCurrentIndex(index)}
               aria-label={`Go to image ${index + 1}`}
-              className={`h-1.5 rounded-full transition-all duration-300 ${
+              className={`h-1.5 rounded-full transition-all duration-300 cursor-pointer ${
                 index === currentIndex
-                  ? "w-6 bg-[#DFC095]"
+                  ? "w-6 bg-accent-champagne"
                   : "w-1.5 bg-white/40 hover:bg-white/70"
               }`}
             />
@@ -93,39 +93,36 @@ export default function AboutCard({
         </div>
 
         {/* Overlay Details */}
-        <div className="absolute bottom-6 inset-x-6 sm:inset-x-8 text-white space-y-1 z-20 pointer-events-none">
+        <div className="absolute bottom-6 inset-x-6 sm:inset-x-8 text-text-inverted space-y-1 z-20 pointer-events-none">
           <h2 className="font-serif text-3xl sm:text-4xl font-normal tracking-tight">
-            Dr. Channa
+            Channa
           </h2>
-          <p className="text-sm sm:text-base text-white/80 font-light">
-            MBChB, MRCS • GMC Registered Doctor
+          <p className="text-caption sm:text-body text-text-inverted/90 font-light">
+            Founder &amp; Advanced Aesthetics Practitioner
           </p>
         </div>
       </div>
 
       {/* Content & Bio Section */}
       <div className="p-6 sm:p-9 space-y-6">
-        <div className="space-y-3 text-base text-[#666666] font-light leading-relaxed">
+        <div className="space-y-3 text-body text-text-muted font-light leading-relaxed">
           <p>
-            I’m Channa, a specialist in skin, aesthetics, and beauty with a
-            passion for helping people feel confident in their own skin. With
-            years of experience and a commitment to the latest techniques, I
-            provide personalized treatments tailored to each client’s needs. At
-            my own beauty space, I’ve created a welcoming and relaxing
-            environment where you can enjoy professional care and stunning
-            results.
+            Trained at London’s Harley Street Academy, Channa combines an
+            obsession with skin health, collagen stimulation, and facial harmony
+            to deliver subtle, undetectable results. Every treatment is bespoke,
+            gentle, and tailored to enhance your natural features.
           </p>
         </div>
 
         {/* Minimal Credential Pills */}
         <div className="grid sm:grid-cols-2 gap-3 pt-1">
-          <div className="flex items-center gap-3 p-3.5 rounded-xl bg-[#FAFAF8] border border-[#EBE5DF] text-sm font-medium text-[#1A1A1A]">
-            <CheckCircle2 className="w-4 h-4 text-[#B8925D] shrink-0" />
-            <span>10+ Years NHS &amp; Surgery</span>
+          <div className="flex items-center gap-3 p-3.5 rounded-control bg-surface-canvas border border-border-subtle text-caption font-medium text-text-primary">
+            <CheckCircle2 className="w-4 h-4 text-accent shrink-0" />
+            <span>Harley Street Academy Certified</span>
           </div>
-          <div className="flex items-center gap-3 p-3.5 rounded-xl bg-[#FAFAF8] border border-[#EBE5DF] text-sm font-medium text-[#1A1A1A]">
-            <CheckCircle2 className="w-4 h-4 text-[#B8925D] shrink-0" />
-            <span>London &amp; Glasgow Clinics</span>
+          <div className="flex items-center gap-3 p-3.5 rounded-control bg-surface-canvas border border-border-subtle text-caption font-medium text-text-primary">
+            <CheckCircle2 className="w-4 h-4 text-accent shrink-0" />
+            <span>St Andrews Clinic • UK &amp; International Clients</span>
           </div>
         </div>
       </div>

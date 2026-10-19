@@ -7,7 +7,8 @@
     "dev:prod": "bun --env-file=.env.production.local next dev",
     "build": "bun --env-file=.env.production.local next build",
     "start": "next start",
-    "clone-prod": "bun scripts/clone-prod-to-sandbox.ts"
+    "clone-prod": "bun scripts/clone-prod-to-sandbox.ts",
+    "import-prod": "bun scripts/import-procedures-to-prod.ts"
   },
   "dependencies": {
     "@base-ui-components/react": "^1.0.0-rc.0",

@@ -30,21 +30,16 @@ export default function Home() {
             Undetectable Precision.
           </h1>
           <div className="flex flex-wrap items-center justify-center gap-y-2 gap-x-4 text-caption sm:text-body text-text-inverted/90 font-normal pt-2">
-            <span className="flex items-center gap-1.5 tracking-wide">
-              <span className="text-accent-champagne font-semibold">10+</span>{" "}
-              Years Medical Experience
+            <span className="tracking-wide">
+              Harley Street Academy Trained
             </span>
             <span className="text-text-inverted/30 hidden sm:inline">•</span>
-            <span className="flex items-center gap-1.5 tracking-wide">
-              <span className="text-accent-champagne font-semibold">
-                ★ 4.9/5
-              </span>{" "}
-              Patient Rating
+            <span className="tracking-wide">
+              5-Star Rated Care
             </span>
             <span className="text-text-inverted/30 hidden sm:inline">•</span>
-            <span className="flex items-center gap-1.5 tracking-wide">
-              <span className="text-accent-champagne font-semibold">GMC</span>{" "}
-              Registered Doctors
+            <span className="tracking-wide">
+              Bespoke Aesthetics
             </span>
           </div>
         </div>

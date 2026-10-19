@@ -152,13 +152,16 @@ export async function GET(request: Request) {
           const resolvedNativeDeposit =
             varLevelDeposit !== null ? varLevelDeposit : itemLevelDeposit;
 
-          // Priority: 1. Native Custom Attribute -> 2. Free Treatment -> 3. Fallback Cap (£30)
+          // Priority: 1. Native Custom Attribute -> 2. Free Treatment -> 3. Fallback Cap (£30 or env config)
           let deposit = 0;
           if (price > 0) {
             if (resolvedNativeDeposit !== null) {
               deposit = Math.min(resolvedNativeDeposit, price);
             } else {
-              deposit = Math.min(30, price);
+              deposit = Math.min(
+                Number(process.env.DEFAULT_DEPOSIT_GBP ?? 30),
+                price,
+              );
             }
           }
 

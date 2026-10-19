@@ -2,6 +2,9 @@ import Logo from "@/components/ui/Logo";
 import Link from "next/link";
 import { ReactNode } from "react";
 
+const SQUARE_BOOKING_URL =
+  "https://app.squareup.com/appointments/buyer/widget/ijk9fdirvexgmg/L31YP31K1NSQS";
+
 interface NavbarProps {
   theme?: "light" | "dark";
   overlay?: boolean;
@@ -37,8 +40,8 @@ export default function Navbar({
 
         <div className="flex items-center gap-2 sm:gap-3 shrink-0">
           {action === "book" && (
-            <Link
-              href="/book"
+            <a
+              href={SQUARE_BOOKING_URL}
               className={`h-9 sm:h-10 px-3.5 sm:px-5 rounded-control font-sans text-caption font-medium flex items-center justify-center transition focus-ring active:scale-[0.98] ${
                 overlay
                   ? "bg-white/10 hover:bg-white/20 text-text-inverted backdrop-blur-sm"
@@ -48,7 +51,7 @@ export default function Navbar({
               }`}
             >
               Book
-            </Link>
+            </a>
           )}
 
           {typeof action !== "string" && action}
