@@ -98,7 +98,7 @@ export default function AboutCard({
             Channa
           </h2>
           <p className="text-caption sm:text-body text-text-inverted/90 font-light">
-            Founder &amp; Advanced Aesthetics Practitioner
+            Founder &amp; Harley Street-Trained Aesthetic Specialist
           </p>
         </div>
       </div>
@@ -107,10 +107,11 @@ export default function AboutCard({
       <div className="p-6 sm:p-9 space-y-6">
         <div className="space-y-3 text-body text-text-muted font-light leading-relaxed">
           <p>
-            Trained at London’s Harley Street Academy, Channa combines an
-            obsession with skin health, collagen stimulation, and facial harmony
-            to deliver subtle, undetectable results. Every treatment is bespoke,
-            gentle, and tailored to enhance your natural features.
+            Harley Street-trained aesthetic specialist Channa is dedicated to
+            understanding the skin, collagen stimulation, dermal fillers, and
+            skin boosters. With a personalised approach, meticulous attention to
+            detail, and genuine care, every treatment is tailored to achieve
+            beautiful, natural-looking results.
           </p>
         </div>
 
@@ -122,7 +123,7 @@ export default function AboutCard({
           </div>
           <div className="flex items-center gap-3 p-3.5 rounded-control bg-surface-canvas border border-border-subtle text-caption font-medium text-text-primary">
             <CheckCircle2 className="w-4 h-4 text-accent shrink-0" />
-            <span>St Andrews Clinic • UK &amp; International Clients</span>
+            <span>Glasgow &amp; London Clinics • UK &amp; Global Clients</span>
           </div>
         </div>
       </div>

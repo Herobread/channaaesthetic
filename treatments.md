@@ -3,7 +3,7 @@ Channa Aesthetics
 London (104 Edgware Road)
 Select Your Treatments
 
-Doctor-led clinical appointments • Add multiple procedures as needed
+Harley Street-trained aesthetic appointments • Add multiple procedures as needed
 All
 Fillers
 Laser Hair Removal

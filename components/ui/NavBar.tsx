@@ -38,7 +38,18 @@ export default function Navbar({
           <Logo theme={theme} />
         </Link>
 
-        <div className="flex items-center gap-2 sm:gap-3 shrink-0">
+        <div className="flex items-center gap-1.5 sm:gap-3 shrink-0">
+          <Link
+            href="/about"
+            className={`px-3 py-1.5 rounded-control font-sans text-caption font-medium transition focus-ring ${
+              overlay
+                ? "text-text-inverted/90 hover:text-text-inverted hover:bg-white/10"
+                : "text-text-muted hover:text-text-primary hover:bg-surface-subtle"
+            }`}
+          >
+            About
+          </Link>
+
           {action === "book" && (
             <a
               href={SQUARE_BOOKING_URL}

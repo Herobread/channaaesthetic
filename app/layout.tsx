@@ -17,8 +17,9 @@ const cormorant = Cormorant_Garamond({
 });
 
 export const metadata = {
-  title: "Channa Aesthetic | Advanced Skin & Aesthetic Clinic",
-  description: "Enhancing Your Natural Beauty",
+  title: "Channa Aesthetic & Beauty | Glasgow & London",
+  description:
+    "Harley Street-trained Aesthetic Specialist in Glasgow and London. Personalised aesthetic treatments, skin health, and natural-looking results.",
 };
 
 export default function RootLayout({

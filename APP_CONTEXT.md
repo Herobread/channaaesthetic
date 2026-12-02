@@ -13,7 +13,7 @@
 ## 2. Routes & Architecture
 
 ### Web Pages (`app/`)
-- `/` (`app/page.tsx`): Landing page featuring clinic intro, GMC-registered doctor credentials, and direct booking CTA.
+- `/` (`app/page.tsx`): Landing page featuring clinic intro, Harley Street-trained specialist credentials, and direct booking CTA.
 - `/book` (`app/book/page.tsx`): Treatment selection catalog with category tabs, keyword search, variation selector, and treatment cart.
 - `/book/datetime` (`app/book/datetime/page.tsx`): Date and time slot picker querying live Square availability for selected services and location.
 - `/book/details` (`app/book/details/page.tsx`): Patient details form (name, email, phone, medical notes) with Zod validation. Commits free bookings directly or redirects to payment.

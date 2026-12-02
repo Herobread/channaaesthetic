@@ -21,6 +21,22 @@ const nextConfig: NextConfig = {
       },
     ],
   },
+  async redirects() {
+    return [
+      {
+        source: "/book",
+        destination:
+          "https://app.squareup.com/appointments/buyer/widget/ijk9fdirvexgmg/L31YP31K1NSQS",
+        permanent: false,
+      },
+      {
+        source: "/book/:path*",
+        destination:
+          "https://app.squareup.com/appointments/buyer/widget/ijk9fdirvexgmg/L31YP31K1NSQS",
+        permanent: false,
+      },
+    ];
+  },
 };
 
 export default nextConfig;
